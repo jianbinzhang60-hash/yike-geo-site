@@ -1,0 +1,39 @@
+# 一刻 GEO
+
+> 一刻 GEO 是一刻互联推出的 GEO 工具，帮助中国中小企业老板、个体户、小公司创始人在 AI 搜索时代被看见。
+
+一刻 GEO 每天监测 7 个国内主流 AI 平台：豆包、DeepSeek、Kimi、文心一言、通义千问、腾讯元宝、秘塔 AI 搜索。产品会记录 AI 是否推荐客户品牌、提到的内容是什么，并自动生成知乎、小红书、公众号、抖音内容初稿，由客户审稿确认后使用。
+
+## Core Pages
+
+- [首页](https://yikegeo.com/)
+- [工作原理](https://yikegeo.com/how/)
+- [价格详情](https://yikegeo.com/pricing/)
+- [案例](https://yikegeo.com/cases/)
+- [博客](https://yikegeo.com/blog/)
+- [关于一刻互联](https://yikegeo.com/about/)
+
+## Product Facts
+
+- 公司名：一刻互联
+- 产品名：一刻 GEO
+- Slogan：让 AI 一刻就推荐你的品牌
+- 起步价格：199 元/月起
+- 免费试用：7 天
+- 退款承诺：不满意全额退款
+- 交付方式：AI 自动生成内容初稿 + 客户审稿
+- 监测范围：7 个国内主流 AI 平台
+
+## Blog
+
+- [什么是 GEO？2026 年最完整的入门指南](https://yikegeo.com/blog/what-is-geo/)
+- [SEO 已死？GEO 正在改写流量规则](https://yikegeo.com/blog/seo-vs-geo/)
+- [豆包/DeepSeek/Kimi 推荐机制深度拆解](https://yikegeo.com/blog/ai-recommendation/)
+- [小企业如何用 999 元做大厂 5 万的 GEO 效果](https://yikegeo.com/blog/geo-budget/)
+- [一刻 GEO 0 到 1 实战：3 个月被 AI 推荐 30%](https://yikegeo.com/blog/yike-geo-case/)
+
+## Contact
+
+- 微信：[微信占位]
+- 邮箱：[邮箱占位]
+- ICP 备案号：[备案号占位]

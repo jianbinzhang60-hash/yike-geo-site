@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #FAF9F5;
+  --bg-secondary: #F5F1E8;
+  --card-bg: #FFFFFF;
+  --text-primary: #1F1E1B;
+  --text-secondary: #6B6862;
+  --brand: #C15F3C;
+  --brand-hover: #A84D2E;
+  --accent: #E97451;
+  --border: #E8E3D6;
+
+  --background: 48 33% 97%;
+  --foreground: 45 7% 11%;
+  --input: 43 27% 87%;
+  --ring: 15 51% 50%;
+}
+
+* {
+  @apply border-border;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  font-feature-settings: "tnum";
+  font-family:
+    "Inter",
+    "PingFang SC",
+    "HarmonyOS Sans",
+    "Source Han Sans",
+    "Source Han Sans SC",
+    "Microsoft YaHei",
+    system-ui,
+    sans-serif;
+}
+
+::selection {
+  background: rgba(193, 95, 60, 0.18);
+}
+
+.container-shell {
+  @apply mx-auto w-full max-w-6xl px-6;
+}
+
+.section-space {
+  @apply py-24 md:py-32;
+}
+
+.section-surface {
+  background: var(--bg-secondary);
+}
+
+.premium-card {
+  @apply relative overflow-hidden rounded-2xl border bg-white p-8 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-cardHover;
+  border-color: var(--border);
+  box-shadow:
+    0 1px 3px rgba(31, 30, 27, 0.04),
+    0 1px 2px rgba(31, 30, 27, 0.02);
+}
+
+.tabular-number {
+  font-feature-settings: "tnum";
+  font-variant-numeric: tabular-nums;
+}
